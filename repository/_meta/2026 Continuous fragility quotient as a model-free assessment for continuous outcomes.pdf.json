@@ -1,0 +1,17 @@
+{
+    "title": "The Continuous Fragility Quotient as a Model-Free Assessment for Continuous Outcomes",
+    "authors": [
+        "Thomas F Heston"
+    ],
+    "journal": "Internet Medical Journal",
+    "year": 2026,
+    "volume": "1",
+    "issue": "1",
+    "pages": "e19445024",
+    "doi": "10.5281/zenodo.19445024",
+    "pmid": "",
+    "abstract": "The continuous fragility quotient (CFQ) is a model-free fragility metric for continuous outcomes that derives entirely from the Welch t-statistic geometry, requiring only published summary statistics. Unlike the continuous fragility index (CFI), which reconstructs pseudo-observations under distributional assumptions, CFQ produces a unique, analyst-independent value normalized to [0,1] for cross-study comparison. CFQ pairs with the Meaningful Change Index (MeCI) to complete the p–fr–nb triplet for continuous outcome trials.",
+    "type": "journal-article",
+    "registry": "datacite",
+    "source": "override-manual"
+}

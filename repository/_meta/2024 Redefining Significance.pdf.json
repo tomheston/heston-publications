@@ -1,0 +1,17 @@
+{
+    "title": "Redefining Significance: Robustness and Percent Fragility Indices in Biomedical Research",
+    "authors": [
+        "Thomas F. Heston"
+    ],
+    "journal": "Stats",
+    "year": 2024,
+    "volume": "7",
+    "issue": "2",
+    "pages": "537-548",
+    "doi": "10.3390/stats7020033",
+    "pmid": "",
+    "abstract": "The p-value has long been the standard for statistical significance in scientific research, but this binary approach often fails to consider the nuances of statistical power and the potential for large sample sizes to show statistical significance despite trivial treatment effects. Including a statistical fragility assessment can help overcome these limitations. One common fragility metric is the fragility index, which assesses statistical fragility by incrementally altering the outcome data in the intervention group until the statistical significance flips. The robustness index takes a different approach by maintaining the integrity of the underlying data distribution while examining changes in the p-value as the sample size changes. The percent fragility index is another useful alternative that is more precise than the fragility index and is more uniformly applied to both the intervention and control groups. Incorporating these fragility metrics into routine statistical procedures could address the reproducibility crisis and increase research efficacy. Using these fragility indices can be seen as a step toward a more mature phase of statistical reasoning, where significance is a multi-faceted and contextually informed judgment.",
+    "type": "journal-article",
+    "registry": "crossref",
+    "source": "crossref"
+}

@@ -1,0 +1,17 @@
+{
+    "title": "A Unified Framework for Fragility Metrics in 2×2 Trials",
+    "authors": [
+        "Thomas F Heston"
+    ],
+    "journal": "Zenodo",
+    "year": 2025,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "doi": "10.5281/zenodo.17167247",
+    "pmid": "",
+    "abstract": "Statistical fragility metrics quantify the robustness of binary trial results beyond the p-value. This framework defines seven fragility measures with standardized computational rules for 2×2 contingency tables, enabling reproducible fragility analysis across medical research studies.",
+    "type": "Preprint",
+    "registry": "datacite",
+    "source": "datacite"
+}
