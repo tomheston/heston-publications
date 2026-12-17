@@ -1,3 +1,4 @@
 repository/*.php
 repository/*.css
+repository/*.dat
 repository/_meta/
