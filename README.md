@@ -14,21 +14,16 @@
 - Open-access tools for reproducibility
 
 ## 🎨 Creative Works
-Books, creative writing, music, and musical essays are located in the /creative-works subdirectory
-
-## 💻 Software
-Software located in the /software subdirectory
+Books, creative writing, music, musical essays, and poetry are kept together with the academic works in the `repository/` folder.
 
 ## 📂 Structure
-Academic works are grouped by publication year and creative works by type.
+All works—academic papers, books, musical essays, and poetry—live in the `repository/` folder. Each filename begins with the publication year, and works are stored as paired `.pdf` and `.md` files (the PDF plus a matching Markdown summary).
 
 Example:
 ```
-/2025/
-  └── IFQ_GPT_summary.md
-
-/creative-works/music
-                 └── 2019_living_the_dream.md
+repository/
+  ├── 2019 Living the Dream (plus commentary).pdf
+  └── 2019 Living the Dream (plus commentary).md
 ```
 
 ## 🔁 Reuse & Citation
